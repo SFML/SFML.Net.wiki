@@ -1,1 +1,1 @@
-[[.NET Core 2.2|NetCore_2_2]]
+[[.NET Core 2|NetCore_2]]
